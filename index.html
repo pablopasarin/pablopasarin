@@ -1,10 +1,91 @@
 ---
-layout: default
-title: "Home"
+layout: null
+title: Pablo Pasarín López
 ---
-
-{% if site.show_excerpts %}
-  {% include home.html %}
-{% else %}
-  {% include archive.html title="Posts" %}
-{% endif %}
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pablo Pasarín López · Ingeniería y matemáticas</title>
+<meta name="description" content="Simulación numérica, investigación y proyectos de matemáticas para Secundaria. Trabajos y recursos de Pablo Pasarín López.">
+<style>
+*{box-sizing:border-box}body{margin:0;color:#142f38;background:#f8f8f3;font:17px/1.53 system-ui,sans-serif}
+a{color:inherit;text-underline-offset:4px}a:hover{color:#087767}
+.wrap{width:min(1120px,90%);margin:auto}header,footer{background:#102e36;color:#fafaf4}header a:hover,footer a:hover{color:#99edcb}
+nav,.nav,.row,footer .wrap{display:flex;align-items:center;justify-content:space-between;gap:22px;flex-wrap:wrap}
+nav{padding:24px 0;border-bottom:1px solid #ffffff36;font-size:15px}nav a,.row,summary{text-decoration:none}
+.brand{font-weight:750;font-size:18px}.brand i{color:#8ce5c8;font:italic 24px Georgia;margin-right:10px}
+.hero{display:grid;grid-template-columns:1.12fr 1fr;align-items:center;gap:4%;padding:64px 0}
+h1,h2,h3,p,figure{margin:0}h1,h2,h3{font:normal clamp(38px,5.4vw,70px)/1.04 Georgia,serif;letter-spacing:-.043em;text-wrap:balance}
+h1 em{color:#94e4c4}header p{max-width:510px;color:#d1e2e4;margin-top:22px}
+svg{display:block;width:100%;height:auto}.eyebrow,figcaption,.meta,small{font:600 12px/1.5 ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase}
+.eyebrow{display:block;margin-bottom:16px;color:#07695e}header .eyebrow,figcaption{color:#9fe6d0}
+figcaption{margin-top:8px;font-size:10px;letter-spacing:.12em;text-align:right}
+section{padding:52px 0;border-bottom:1px solid #b5c5c3}h2{font-size:clamp(34px,4vw,48px);margin-bottom:26px}
+.grid{display:grid;gap:22px;grid-template-columns:repeat(2,minmax(0,1fr))}
+article{background:white;border:1px solid #dae1de;border-radius:14px;overflow:hidden}
+.art{height:154px;display:grid;place-items:center;background:var(--bg);color:var(--fg)}.art svg{height:140px}
+.copy{padding:24px 27px 26px}.meta{color:var(--fg)}h3{font-size:32px;margin:9px 0 12px}
+p{color:#425960}details{margin-top:20px;border-top:1px solid #dfe5e2;padding-top:15px}summary{color:var(--fg);font-weight:650;cursor:pointer;font-size:16px}
+summary::marker{color:var(--fg)}label,output{display:block;margin:14px 0}output{color:var(--fg);font-weight:700}
+input{accent-color:var(--fg);display:block;width:100%;margin:12px 0}input[type=number]{font:inherit;padding:6px;border:1px solid #78918b;border-radius:6px}
+details a{display:inline-block;margin-top:14px;font-weight:600;font-size:15px}details p{font-size:16px;margin-top:14px}
+.row{border-top:1px solid #cbd6d2;padding:19px 0;flex-wrap:nowrap}.row b{font-size:19px;font-weight:600}.row span{flex:1}
+.row small{display:block;color:#42685f;margin-top:4px;font-size:11px}.row i{font:24px Georgia;color:#057565}
+.row:hover b{text-decoration:underline;text-underline-offset:5px}.more{display:inline-block;color:#07695e;margin-top:18px;font-weight:650}
+footer .wrap{padding:32px 0;font-size:15px}a:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid #dd8415;outline-offset:4px}
+@media(max-width:760px){.hero,.grid{grid-template-columns:1fr}.hero{padding:38px 0;gap:25px}figure{max-width:450px;margin:auto}h1{font-size:clamp(39px,8.6vw,57px)}.nav{gap:16px;font-size:14px}nav{gap:12px}.copy{padding:20px}section{padding:36px 0}body{font-size:16px}.row b{font-size:17px}.art{height:132px}.art svg{height:120px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav><a class="brand" href="./"><i>∿</i>Pablo Pasarín López</a><div class="nav"><a href="#aula">Aula</a><a href="#investigacion">Investigación</a><a href="#archivo">Recursos</a><a href="about/">Sobre mí</a></div></nav>
+<div class="hero"><div><span class="eyebrow">Pontevedra · Galicia</span><h1>Ingeniería y<br><em>matemáticas</em></h1>
+<p>Soy ingeniero mecánico y profesor de Matemáticas. Aquí comparto mis trabajos de simulación numérica y las actividades que diseño para mis clases de Secundaria.</p></div>
+<figure><svg id="flow" viewBox="-250 -125 500 250" role="img" aria-label="Líneas de corriente de un flujo potencial alrededor de un cilindro"><defs><pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle r="1" cx="1" cy="1" fill="#58858c"/></pattern></defs><rect x="-250" y="-125" width="500" height="250" fill="url(#dots)"/><g id="curves" fill="none" stroke="#83e2c6"></g><circle r="58" fill="#143f46" stroke="#d7f0e9"/><path d="M0 0L41 -41" stroke="#ffc783"/><circle r="3" fill="#ffc783"/><text x="12" y="-24" fill="#ffc783" font-size="16" font-family="Georgia" font-style="italic">R</text></svg><figcaption>01 / Flujo potencial alrededor de un cilindro</figcaption></figure></div></div></header>
+<main class="wrap">
+<section id="aula"><span class="eyebrow">Curso 2026–2027</span><h2>Matemáticas en el aula</h2><div class="grid">
+<article style="--bg:#f8dfcd;--fg:#913532"><div class="art"><svg viewBox="0 0 400 150" aria-hidden="true"><defs><g id="shake"><path d="M-29 48L-37 -38H37L29 48Z" fill="currentColor"/><path d="M-32 -21Q-17 -32 0 -21T32 -21L26 43H-26Z" fill="#ffb04b"/><path d="M7 -13L18 -61H39" stroke="currentColor" fill="none" stroke-width="6"/><circle r="15" cy="9" fill="#fff4e8"/></g></defs><use href="#shake" transform="translate(145 83) rotate(-8)"/><use href="#shake" transform="translate(251 82) rotate(9)" color="#1c655a"/><path d="M75 55l-16 -7m21 -7l-9 -16m250 32l18 -9m-29 -6l8 -16" stroke="currentColor" stroke-width="4"/></svg></div>
+<div class="copy"><span class="meta">3.º ESO · Porcentajes y costes</span><h3>Concurso de batidos</h3><p>¿Gana más quien recibe más votos? Cada equipo diseña un batido con al menos cuatro ingredientes, prepara la etiqueta y fija un precio. Hay dos premios, uno por popularidad y otro por beneficio.</p>
+<details><summary>Calcular el beneficio</summary><p>Ejemplo con diez botellas que cuestan 1,20 € cada una y se venden a 2 €. Cada voto equivale a una venta.</p><label>Votos <strong id="nv"></strong><input id="votes" type="range" min="0" max="10" value="7"></label><output id="profit"></output><a href="docs/aula/batidos.pdf">Cartel del concurso · PDF</a></details></div></article>
+<article style="--bg:#d6ece0;--fg:#12614d"><div class="art"><svg viewBox="0 0 400 150" aria-label="Ejemplo simulado de 317 a 203 envases de un solo uso" role="img"><path d="M68 120H334" stroke="currentColor"/><rect x="106" y="34" width="72" height="86" fill="currentColor"/><rect x="221" y="65" width="72" height="55" fill="#379776"/><g text-anchor="middle" fill="currentColor" font-family="monospace"><text x="142" y="26" font-size="18">317</text><text x="257" y="57" font-size="18">203</text><text x="142" y="139">ANTES</text><text x="257" y="139">DESPUÉS</text></g></svg></div>
+<div class="copy"><span class="meta">2.º ESO · Estadística</span><h3>Menos envases en el recreo</h3><p>¿Funciona una campaña para reducir los envases de un solo uso? Los equipos diseñan carteles y comparan dos semanas de observaciones mediante tablas de frecuencias, gráficos y medidas de dispersión.</p>
+<details><summary>Comparar dos muestras simuladas</summary><p>De 500 observaciones por semana, 317 corresponden a envases de un solo uso antes de la campaña. Modifica el segundo recuento.</p><label>Después <strong id="na"></strong><input type="range" id="after" min="0" max="500" value="203"></label><output id="diff"></output><p>El cambio en puntos porcentuales compara las dos proporciones. La variación relativa toma como referencia el valor inicial.</p></details></div></article><article style="--bg:#e3e3f6;--fg:#494489"><div class="art"><svg viewBox="0 0 400 150" role="img" aria-label="Árbol con dos ramas por bifurcación"><g id="tree" stroke="currentColor" stroke-linecap="round"></g></svg></div>
+<div class="copy"><span class="meta">2.º ESO · Potencias y geometría</span><h3>Fractales en la naturaleza</h3><p>En parejas, el alumnado busca un patrón que se repita a distintas escalas y lo representa con un dibujo o una maqueta. Después explica su regla de formación y predice el siguiente nivel.</p>
+<details><summary>Hacer crecer un árbol fractal</summary><p>El tronco es el nivel cero. Cada segmento se divide en dos ramas más cortas.</p><label>Nivel <strong id="nl"></strong><input type="range" min="0" max="8" value="5" id="level"></label><output id="count"></output><a href="docs/aula/fractales.pdf">Rúbrica de la actividad · PDF</a></details></div></article>
+<article style="--bg:#faedbd;--fg:#77470b"><div class="art"><svg viewBox="0 0 400 150" aria-hidden="true"><g transform="translate(200 75) rotate(-13)"><path d="M-112 0L-64 -46H96V46H-64Z" fill="#edac3d" stroke="currentColor" stroke-width="2"/><circle cx="-70" r="9" fill="#faedbd" stroke="currentColor" stroke-width="2"/><text x="12" y="23" text-anchor="middle" font-family="Georgia" font-size="75" fill="currentColor">%</text><path d="M-70 0Q-146 -68 -145 -15T-70 0" fill="none" stroke="currentColor" stroke-width="3"/></g></svg></div>
+<div class="copy"><span class="meta">Porcentajes · Consumo</span><h3>Tier list de rebajas</h3><p>Una rebaja de 15 € puede ser mejor que una de 30 €. Para comparar las ofertas, calculamos el descuento sobre el precio original y las ordenamos en seis categorías, de S a F.</p>
+<details><summary>Clasificar una oferta</summary><label>Precio original (€)<input type="number" min="0.01" step="0.01" id="price" value="80"></label><label>Precio rebajado (€)<input type="number" min="0" step="0.01" id="sale" value="54"></label><output id="tier"></output><p>Los descuentos mínimos son del 35 % para S, 31 % para A, 30 % para B, 28 % para C y 20 % para D. El resto queda en F.</p><a href="docs/aula/rebajas.pdf">Plantilla de clasificación · PDF</a></details></div></article></div></section>
+<section id="investigacion"><span class="eyebrow">Ingeniería · Métodos numéricos</span><h2>Simulación e investigación</h2>
+<a class="row" href="docs/investigacion/Investigacion-doctoral-PVC.pdf"><span><b>Transporte y extrusión de masillas de PVC</b><small>Investigación doctoral · Universidade de Vigo · Síntesis · PDF</small></span><i>↗</i></a>
+<a class="row" href="docs/investigacion/JT-60SA-Pablo-Pasarin.pdf"><span><b>Simulador mecánico de los imanes de JT-60SA</b><small>Fusion for Energy · Garching · PDF en inglés</small></span><i>↗</i></a>
+<a class="row" href="docs/investigacion/TFM-Pablo-Pasarin.pdf"><span><b>Filtrado electromagnético de aluminio reciclado</b><small>TFM · Matemática Industrial · PDF</small></span><i>↗</i></a>
+<a class="more" href="simulacion-numerica/">Leer sobre los tres trabajos →</a></section>
+<section id="archivo"><span class="eyebrow">Biblioteca</span><h2>Recursos y publicaciones</h2>
+{% for post in site.posts %}{% unless post.url contains 'simulacion-numerica' %}
+<a class="row" href="{{ post.url | relative_url }}"><span><b>{{ post.title | escape }}</b><small>{{ post.date | date: "%Y" }}{% if post.url contains 'temario-matematicas' %} · 23 temas en PDF{% elsif post.url == '/temario/' %} · Tema 22{% endif %}</small></span><i>→</i></a>
+{% endunless %}{% endfor %}</section></main>
+<footer><div class="wrap"><b>Pablo Pasarín López</b><div class="nav"><a href="https://github.com/pablopasarin">GitHub</a><a href="https://www.linkedin.com/in/pablopasarin/">LinkedIn</a><a href="#">Volver arriba ↑</a></div></div></footer>
+<script>
+const el=id=>document.getElementById(id),num=id=>el(id).valueAsNumber,fmt=(x,n=1)=>x.toLocaleString('es-ES',{minimumFractionDigits:n,maximumFractionDigits:n});
+for(let i=1;i<=17;i++){
+ let d='';
+ for(let x=-250;x<=250;x+=3){
+ let lo=0,hi=220;
+ for(let j=0;j<20;j++){let y=(lo+hi)/2;if(y*(1-3364/(x*x+y*y))<i*7)lo=y;else hi=y}
+ d+=(d?'L':'M')+x+' '+hi.toFixed(2)}
+ for(const sign of [-1,1])el('curves').insertAdjacentHTML('beforeend','<path transform="scale(1 '+sign+')" opacity="'+(1-i*.035)+'" d="'+d+'"/>')
+}
+function update(){
+ const v=num('votes'),a=num('after'),n=num('level');
+ el('nv').textContent=v;el('profit').textContent=v+' × 2 € − 12 € = '+(2*v-12)+' €';
+ el('na').textContent=a;el('diff').textContent='Del 63,4 % al '+fmt(a/5)+' %. Cambio de '+fmt((a-317)/5)+' puntos porcentuales. Variación relativa del '+fmt((a-317)*100/317)+' %.';
+ el('nl').textContent=n;el('count').innerHTML='Último nivel: 2<sup>'+n+'</sup> = '+(2**n)+'. Segmentos en total: '+(2**(n+1)-1)+'.';
+ let tree='';
+ function branch(x,y,l,t,k){const X=x+Math.sin(t)*l,Y=y-Math.cos(t)*l;tree+='<path stroke-width="'+(l/8)+'" d="M'+x+' '+y+'L'+X+' '+Y+'"/>';if(k<n)for(const s of [-1,1])branch(X,Y,l*.73,t+s*.58,k+1)}
+ branch(200,143,44,0,0);el('tree').innerHTML=tree;
+ const p=Math.round(num('price')*100),q=Math.round(num('sale')*100),d=(p-q)*100;
+ el('tier').textContent=p>0&&q>=0&&q<=p&&el('price').validity.valid&&el('sale').validity.valid?'Descuento del '+fmt(d/p,2)+' % · Categoría '+['S','A','B','C','D','F'][[35,31,30,28,20,0].findIndex(x=>d>=x*p)]:'Introduce un precio original positivo y un precio final entre cero y el original, con dos decimales como máximo.'
+}
+document.querySelectorAll('input').forEach(e=>e.addEventListener('input',update));update()
+</script></body></html>
